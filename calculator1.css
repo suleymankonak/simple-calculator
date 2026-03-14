@@ -1,0 +1,75 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1e2f; 
+    user-select: none;
+}
+
+.calculator {
+    background: linear-gradient(145deg, #6c5ce7, #a29bfe); 
+    width: 400px;
+    height: 600px;
+    margin: 100px auto;
+    padding: 20px;  
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);   
+    font-size: 40px;
+    text-align: right;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.buttons {
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 50px;
+}
+
+.number-input {
+    height: 80px;
+    font-size: 40px;
+    text-align: right;
+    padding: 10px;
+    margin-right: 18px;
+    width: 85%;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #fff;
+   
+}
+
+.btn {
+    height: 80px;
+    font-size: 30px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #74b9ff, #0984e3);
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+.btn:active {
+    background: linear-gradient(145deg, #0984e3, #74b9ff);
+    transform: scale(0.97);
+}
+
+#clear {
+    background: linear-gradient(to right, #ff7675, #d63031);
+}
+
+#equals {
+    background: linear-gradient(to right, #55efc4, #00b894); 
+}
+
+.number {
+    background: linear-gradient(to right, #81ecec, #00cec9);
+}
+
+.process {
+    background: linear-gradient(to right, #ffeaa7, #fab1a0); 
+}
